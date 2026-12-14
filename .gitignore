@@ -1,0 +1,16 @@
+# Generated model artifacts — rebuild by running the scripts
+models/
+data/
+
+# Generated result plots and tables — rebuild by running the scripts
+results/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# macOS
+.DS_Store
